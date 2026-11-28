@@ -97,4 +97,5 @@ single feature should be as self-contained as possible.
 
 9. Before adding handling for an edge case, such as a guard against
    misuse or a check for unusual input, name the real use that would hit
-   it. If you can't, leave it out. This applies to suggesting fixes too.
+   it. If you can't, leave it out. This applies to reporting problems
+   and suggesting fixes too.
