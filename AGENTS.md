@@ -99,3 +99,12 @@ single feature should be as self-contained as possible.
    misuse or a check for unusual input, name the real use that would hit
    it. If you can't, leave it out. This applies to reporting problems
    and suggesting fixes too.
+
+10. When looking for speed-ups, don't jump to the first fix. Before
+    proposing anything, spell out (a) a target: what should be
+    achievable, judging by how the best other projects do it or by the
+    cost of the unavoidable core work; and (b) candidate approaches at
+    different levels, from tweaking details to changing how the code is
+    used or structured, with a rough estimate of each one's gain. Pursue
+    what closes most of the gap to the target. If the best you find
+    falls well short of it, say so and why.
